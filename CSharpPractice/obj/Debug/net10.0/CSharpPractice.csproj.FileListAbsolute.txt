@@ -1,0 +1,14 @@
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\bin\Debug\net10.0\CSharpPractice.exe
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\bin\Debug\net10.0\CSharpPractice.deps.json
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\bin\Debug\net10.0\CSharpPractice.runtimeconfig.json
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\bin\Debug\net10.0\CSharpPractice.dll
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\bin\Debug\net10.0\CSharpPractice.pdb
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\obj\Debug\net10.0\CSharpPractice.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\obj\Debug\net10.0\CSharpPractice.AssemblyInfoInputs.cache
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\obj\Debug\net10.0\CSharpPractice.AssemblyInfo.cs
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\obj\Debug\net10.0\CSharpPractice.csproj.CoreCompileInputs.cache
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\obj\Debug\net10.0\CSharpPractice.dll
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\obj\Debug\net10.0\refint\CSharpPractice.dll
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\obj\Debug\net10.0\CSharpPractice.pdb
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\obj\Debug\net10.0\CSharpPractice.genruntimeconfig.cache
+C:\Users\saudm\Downloads\C# Course 1\TaskManager\CSharpPractice\obj\Debug\net10.0\ref\CSharpPractice.dll
