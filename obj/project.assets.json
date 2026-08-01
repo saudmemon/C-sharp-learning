@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\saudm\\Downloads\\C# Course 1\\TaskManager\\TaskManager.csproj",
-      "projectName": "TaskManager",
-      "projectPath": "C:\\Users\\saudm\\Downloads\\C# Course 1\\TaskManager\\TaskManager.csproj",
+      "projectUniqueName": "C:\\Users\\saudm\\Downloads\\C# Course 1\\C#Learning\\C#Learning.csproj",
+      "projectName": "C#Learning",
+      "projectPath": "C:\\Users\\saudm\\Downloads\\C# Course 1\\C#Learning\\C#Learning.csproj",
       "packagesPath": "C:\\Users\\saudm\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\saudm\\Downloads\\C# Course 1\\TaskManager\\obj\\",
+      "outputPath": "C:\\Users\\saudm\\Downloads\\C# Course 1\\C#Learning\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\saudm\\AppData\\Roaming\\NuGet\\NuGet.Config"
