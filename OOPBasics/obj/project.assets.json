@@ -13,11 +13,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\saudm\\Downloads\\C# Course 1\\C#Learning\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj",
-      "projectName": "MyFirstConsoleApp",
-      "projectPath": "C:\\Users\\saudm\\Downloads\\C# Course 1\\C#Learning\\MyFirstConsoleApp\\MyFirstConsoleApp.csproj",
+      "projectUniqueName": "C:\\Users\\saudm\\Downloads\\C# Course 1\\C#Learning\\OOPBasics\\OOPBasics.csproj",
+      "projectName": "OOPBasics",
+      "projectPath": "C:\\Users\\saudm\\Downloads\\C# Course 1\\C#Learning\\OOPBasics\\OOPBasics.csproj",
       "packagesPath": "C:\\Users\\saudm\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\saudm\\Downloads\\C# Course 1\\C#Learning\\MyFirstConsoleApp\\obj\\",
+      "outputPath": "C:\\Users\\saudm\\Downloads\\C# Course 1\\C#Learning\\OOPBasics\\obj\\",
       "projectStyle": "PackageReference",
       "configFilePaths": [
         "C:\\Users\\saudm\\AppData\\Roaming\\NuGet\\NuGet.Config"
